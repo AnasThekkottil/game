@@ -68,3 +68,16 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+/**
+ * Memory Game (React)
+ * - Pairs of emoji cards
+ * - Flip on click, match logic with delay
+ * - Board locks during mismatch reveal
+ * - Timer starts on first flip, stops on win
+ * - Attempts counter (pair checks)
+ * - Restart + difficulty (Easy/Medium/Hard)
+ * - Responsive grid + flip animations + match glow
+ */
